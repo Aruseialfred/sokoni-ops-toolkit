@@ -1,0 +1,6 @@
+product_code,name,category,price_kes,stock,status
+P001,Jogoo Maize Flour 2kg,Unga & Cereals,220,45,OK
+P002,Pembe Wheat Flour 2kg,Unga & Cereals,210,4,Low
+P003,Electric Kettle 1.7L,Electronics,1850,12,OK
+P004,Dishwashing Liquid 1L,Household Goods,350,3,Low
+P005,Extension Cable 4-Way,Electronics,950,2,Low
