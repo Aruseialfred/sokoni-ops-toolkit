@@ -1,0 +1,8 @@
+=== Sokoni Stock Summary ===
+Total Products : 5
+Low Stock Items: 3
+
+--- Items Needing Restock ---
+P002,Pembe Wheat Flour 2kg,Unga & Cereals,210,4,Low
+P004,Dishwashing Liquid 1L,Household Goods,350,3,Low
+P005,Extension Cable 4-Way,Electronics,950,2,Low
